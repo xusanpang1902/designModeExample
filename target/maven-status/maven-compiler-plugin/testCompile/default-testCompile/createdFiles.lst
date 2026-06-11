@@ -1,0 +1,14 @@
+com\example\designpattern\behavioral\templatemethod\OrderExportTemplateTest.class
+com\example\designpattern\creational\builder\OrderTest.class
+com\example\designpattern\behavioral\observer\OrderSubjectTest.class
+com\example\designpattern\behavioral\command\StockCommandInvokerTest.class
+com\example\designpattern\structural\decorator\ReceiptPrinterTest.class
+com\example\designpattern\behavioral\strategy\OrderPriceServiceTest.class
+com\example\designpattern\structural\proxy\CachedProductRepositoryProxyTest.class
+com\example\designpattern\creational\factorymethod\LogisticsFactoryTest.class
+com\example\designpattern\structural\adapter\LegacyBankPaymentAdapterTest.class
+com\example\designpattern\structural\facade\CheckoutFacadeTest.class
+com\example\designpattern\creational\prototype\CampaignPlanTest.class
+com\example\designpattern\behavioral\state\OrderContextTest.class
+com\example\designpattern\creational\singleton\AppConfigTest.class
+com\example\designpattern\creational\singleton\TripleTest.class

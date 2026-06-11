@@ -1,0 +1,14 @@
+D:\GitWorkSpace\designModeExample\src\test\java\com\example\designpattern\behavioral\command\StockCommandInvokerTest.java
+D:\GitWorkSpace\designModeExample\src\test\java\com\example\designpattern\behavioral\observer\OrderSubjectTest.java
+D:\GitWorkSpace\designModeExample\src\test\java\com\example\designpattern\behavioral\state\OrderContextTest.java
+D:\GitWorkSpace\designModeExample\src\test\java\com\example\designpattern\behavioral\strategy\OrderPriceServiceTest.java
+D:\GitWorkSpace\designModeExample\src\test\java\com\example\designpattern\behavioral\templatemethod\OrderExportTemplateTest.java
+D:\GitWorkSpace\designModeExample\src\test\java\com\example\designpattern\creational\builder\OrderTest.java
+D:\GitWorkSpace\designModeExample\src\test\java\com\example\designpattern\creational\factorymethod\LogisticsFactoryTest.java
+D:\GitWorkSpace\designModeExample\src\test\java\com\example\designpattern\creational\prototype\CampaignPlanTest.java
+D:\GitWorkSpace\designModeExample\src\test\java\com\example\designpattern\creational\singleton\AppConfigTest.java
+D:\GitWorkSpace\designModeExample\src\test\java\com\example\designpattern\creational\singleton\TripleTest.java
+D:\GitWorkSpace\designModeExample\src\test\java\com\example\designpattern\structural\adapter\LegacyBankPaymentAdapterTest.java
+D:\GitWorkSpace\designModeExample\src\test\java\com\example\designpattern\structural\decorator\ReceiptPrinterTest.java
+D:\GitWorkSpace\designModeExample\src\test\java\com\example\designpattern\structural\facade\CheckoutFacadeTest.java
+D:\GitWorkSpace\designModeExample\src\test\java\com\example\designpattern\structural\proxy\CachedProductRepositoryProxyTest.java
